@@ -146,7 +146,7 @@ Para la base de datos tabular principal, exploramos **3 opciones** antes de toma
 1. Clonar el repositorio:
    ```bash
    git clone https://github.com/TheTGM/fifa_eda.git
-   cd proyecto-analisis-datos
+   cd fifa_eda
    ```
 
 2. Instalar dependencias:
